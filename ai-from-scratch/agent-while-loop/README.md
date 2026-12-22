@@ -10,7 +10,7 @@ You need [uv](https://docs.astral.sh/uv/) and [Ollama](https://ollama.com), sign
 
 ```sh
 git clone https://github.com/willowvibe/python-decoder-code
-cd python-decoder-code/ai-agent-while-loop
+cd python-decoder-code/ai-from-scratch/agent-while-loop
 uv run agent.py "What was UPI's highest month by transaction volume?"
 ```
 

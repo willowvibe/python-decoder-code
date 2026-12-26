@@ -2,3 +2,6 @@ runs/
 __pycache__/
 .pytest_cache/
 .venv/
+.mypy_cache/
+.ruff_cache/
+claude-code/three-python-skills/daily-orders/out/

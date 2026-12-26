@@ -11,6 +11,19 @@ More at [pythondecoder.com](https://pythondecoder.com).
 |---|---|
 | [`agent-while-loop`](ai-from-scratch/agent-while-loop) | An AI agent in 100 lines of plain Python: one `while` loop, two tools, no framework |
 
+### Claude Code
+
+| Example | What it is |
+|---|---|
+| [`three-python-skills`](claude-code/three-python-skills) | Three skills in three small projects: tests in your style, ruff + mypy fixes, and a data script |
+
+### Python
+
+| Example | What it is |
+|---|---|
+| [`slow-script-race`](python/slow-script-race) | One slow report script made fast: a better loop, the JIT, PyPy, Polars and Rust |
+| [`tiny-gpt`](python/tiny-gpt) | A small GPT in one file of PyTorch, and a script that breaks it one part at a time |
+
 ## How the folders work
 
 Examples are grouped by topic, then one folder per video or Short:
